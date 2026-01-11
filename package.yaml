@@ -1,0 +1,36 @@
+name: haskell-starter
+version: 0.1.0.0
+synopsis: A Haskell starter project with Claude Code integration
+license: MIT
+
+dependencies:
+  - base >= 4.14 && < 5
+
+ghc-options:
+  - -Wall
+  - -Wcompat
+  - -Widentities
+  - -Wincomplete-record-updates
+  - -Wincomplete-uni-patterns
+  - -Wmissing-home-modules
+  - -Wpartial-fields
+  - -Wredundant-constraints
+
+library:
+  source-dirs: src
+
+executables:
+  haskell-starter:
+    main: Main.hs
+    source-dirs: app
+    dependencies:
+      - haskell-starter
+
+tests:
+  haskell-starter-test:
+    main: Spec.hs
+    source-dirs: test
+    dependencies:
+      - haskell-starter
+      - hspec
+      - QuickCheck

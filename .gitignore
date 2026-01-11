@@ -1,0 +1,27 @@
+# Haskell
+dist-newstyle/
+.cabal-sandbox/
+cabal.sandbox.config
+*.hi
+*.o
+*.dyn_hi
+*.dyn_o
+.stack-work/
+*.cabal
+!cabal.project
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.ghc.environment.*
+
+# OS
+.DS_Store
+
+# Output
+output/
+
+# Local env
+.env
+.env.local
