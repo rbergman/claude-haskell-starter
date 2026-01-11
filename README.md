@@ -6,6 +6,15 @@ A minimal Haskell project scaffold with Claude Code integration.
 
 - GHC 9.4+
 - Cabal 3.8+
+- Beads (see below)
+
+## Beads (Issue Tracking)
+
+### Install (macOS/Linux)
+curl -fsSL https://raw.githubusercontent.com/steveyegge/beads/main/scripts/install.sh | bash
+
+### Initialize (Humans run this once)
+bd init
 
 ## Quick Start
 
@@ -64,14 +73,3 @@ This repo includes skills for Claude Code:
 - **orchestrator/subagents** - Session patterns
 
 See `CLAUDE.md` for AI assistant setup.
-
-## Beads (Issue Tracking)
-
-### Install (macOS/Linux)
-curl -fsSL https://raw.githubusercontent.com/steveyegge/beads/main/scripts/install.sh | bash
-
-### Initialize (Humans run this once)
-bd init
-
-### Tell your agent
-echo "Use 'bd' for task tracking" >> AGENTS.md
