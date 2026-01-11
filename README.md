@@ -74,3 +74,58 @@ This repo includes skills for Claude Code:
 - **orchestrator/subagents** - Session patterns
 
 See `CLAUDE.md` for AI assistant setup.
+
+---
+
+## Appendix: Workflow Reference
+
+### The Development Loop
+
+**Phase 1 — Convergence:** Discuss until aligned. Activate `haskell-pro` for Haskell work. Use `/refine` for ambiguous specs.
+
+**Phase 2 — Task Breakdown:** Create beads (`bd create`), set dependencies (`bd dep add`), identify parallelism.
+
+**Phase 3 — Execution:** Use `/subagents` for multi-task orchestration. Review before commit. One commit per unit.
+
+### Context Management
+
+| Threshold | Action |
+|-----------|--------|
+| 80-150k tokens | Find pause point |
+| Ready to pause | `/precompact` → copy → `/clear` → paste |
+| New session | Paste precompact + `bd ready` |
+
+**Cardinal Rule:** Never exceed one built-in compaction. Multiple compactions compound information loss.
+
+### Quick Reference
+
+| Situation | Action |
+|-----------|--------|
+| New idea | Conversation → convergence |
+| Low-confidence spec | `/breakdown` or `/refine` |
+| Ready to implement | `bd create` → `/subagents` |
+| Context high | `/precompact` → `/clear` → paste |
+| Task complete | Review, commit, `bd close <id>` |
+| Session start | `bd ready` to find work |
+
+### Local Commands
+
+| Command | Purpose |
+|---------|---------|
+| `/breakdown` | Decompose specs → atomic tasks |
+| `/refine` | Sharpen ambiguous requirements |
+| `/precompact` | Generate handoff prompt |
+| `/subagent` | Delegate single task |
+| `/subagents` | Orchestrate parallel work |
+| `/review` | Architecture/code review |
+
+### Local Skills
+
+| Skill | When to Use |
+|-------|-------------|
+| `haskell-pro` | Any Haskell code |
+| `tdd` | Before implementing features/fixes |
+| `debugging` | Before proposing bug fixes |
+| `brainstorming` | Before creative/design work |
+| `orchestrator` | Session start (primary) |
+| `subagent` | When delegated |
