@@ -13,8 +13,9 @@ A minimal Haskell project scaffold with Claude Code integration.
 ### Install (macOS/Linux)
 curl -fsSL https://raw.githubusercontent.com/steveyegge/beads/main/scripts/install.sh | bash
 
-### Initialize (Humans run this once)
-bd init
+### Healthcheck
+
+Run `bd doctor` and if issues are found, follow instructions.
 
 ## Quick Start
 
